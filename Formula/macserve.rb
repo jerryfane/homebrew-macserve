@@ -1,19 +1,19 @@
 # Rendered by checks/homebrew-formula from assets/homebrew/macserve.rb.tmpl
-# for v0.1.61. Do not edit by hand: copy the release asset into the tap.
+# for v0.1.86. Do not edit by hand: copy the release asset into the tap.
 class Macserve < Formula
   desc "Hardened GitHub Actions runner service for a Mac"
   homepage "https://github.com/jerryfane/macserve"
-  url "https://github.com/jerryfane/macserve/releases/download/v0.1.61/macserve-darwin-arm64"
-  version "0.1.61"
-  sha256 "08e3f7cb77fb58a77e5db8e96af868153de8346d6ca5d1f155ea6d4fb9ae9150"
+  url "https://github.com/jerryfane/macserve/releases/download/v0.1.86/macserve-darwin-arm64"
+  version "0.1.86"
+  sha256 "f7ef3f927784c6260f15666fe315b59bff2b3184f00587215b71f9bd75126b6b"
   license "Apache-2.0"
 
   depends_on arch: :arm64
   depends_on :macos
 
   resource "macserve-controller" do
-    url "https://github.com/jerryfane/macserve/releases/download/v0.1.61/macserve-controller-darwin-arm64"
-    sha256 "06f6fe1ba513220919320870cff3e59afb36d6e3e6662b9cbb8a417ffcbbbc8b"
+    url "https://github.com/jerryfane/macserve/releases/download/v0.1.86/macserve-controller-darwin-arm64"
+    sha256 "b502f60c9cba8baaddfe478cd911a38e5a8e5f86d5158f0146903473c0a827ed"
   end
 
   def install
